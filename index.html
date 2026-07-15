@@ -1,44 +1,87 @@
-<!doctype html>
-<html>
-  <head>
+<!DOCTYPE html>
+<html lang="en">
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>David Aniekpeno Nkereuwmem | Home</title>
+    <title>David Aniekpeno Nkereuwem | Home</title>
     <link rel="stylesheet" href="style.css" />
-  </head>
+</head>
+<body>
 
-  <body>
-    <h1>Welcome to My Website</h1>
-    <p>My name is <strong>David, Aniekpeno Nkereuwem</strong>.</p>
-    <p>Registration Number: <strong>AK22/PHS/CSC/018</strong></p>
-    <hr />
-    <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <hr />
-    <h2>Comment Form</h2>
-    <form>
-      <label>Your Name:</label><br />
-      <input type="text" placeholder="Enter your name" /><br /><br />
+    <!--- Header --->
+    <header>
+        <div class="container header-content">
+            <div class="logo">David<span>.</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
 
-      <label>Your Comment:</label><br />
-      <textarea
-        rows="5"
-        cols="40"
-        placeholder="Leave your comment here"
-      ></textarea
-      ><br /><br />
-      <button type="submit">Send Comment</button>
-    </form>
-    <hr />
-    <a href="/RetailStore/index.html">
-      <button>Go to Retail Store Website</button>
-    </a>
-  </body>
+    <!--- Main --->
+    <main>
+        <div class="container">
+            <h1 class="page-title">Welcome to My Website</h1>
+
+            <div class="card">
+                <p>My name is<strong> David, Aniekpeno Nkereuwem</strong></p>
+                <p>Registration Number: <strong>AK22/PHS/CSC/018</strong></p>
+            </div>
+
+            <h2 class="sub-title">Leave a Comment</h2>
+            <div class="card">
+                <form action="https://api.web3forms.com/submit" method="POST" id="commentForm" onsubmit="return handleComment(event)">
+                   <input
+                      type="hidden"
+                      name="access_key"
+                      value="a1b792d3-d0cf-4e24-a5fa-fda09da6e09f"
+                    />
+                    <div class="form-group">
+                        <label for="commentName">Your Name</label>
+                        <input type="text" id="commentName" placeholder="Enter your name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="commentText">Your Comment</label>
+                        <textarea id="commentText" rows="4" placeholder="Leave your comment here" required></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Comment</button>
+                </form>
+                <div id="commentMessage" style="margin-top:15px; font-weight:600; color:var(--secondary);"></div>
+            </div>
+
+            <div class="text-center mt-20">
+                <a href="/RetailStore/index.html" class="btn btn-secondary">Go to Retail Store Website</a>
+            </div>
+        </div>
+    </main>
+
+    <!--- Footer --->
+    <footer>
+        <div class="container">
+            &copy; 2026 <span>David Aniekpeno Nkereuwem</span> &bull; All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        function handleComment(e) {
+            e.preventDefault();
+            const name = document.getElementById('commentName').value.trim();
+            const text = document.getElementById('commentText').value.trim();
+            if (name && text) {
+                document.getElementById('commentMessage').innerHTML = `Thank you, ${name}! Your comment has been received.`;
+                document.getElementById('commentForm').reset();
+            } else {
+                alert('Please fill in both fields.');
+            }
+            return false;
+        }
+    </script>
+
+</body>
 </html>

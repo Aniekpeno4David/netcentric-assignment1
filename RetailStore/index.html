@@ -1,41 +1,78 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
   <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Smart Retail Store</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Retail Store | Home</title>
+    <link rel="stylesheet" href="style.css" />
   </head>
   <body>
     <header>
-      <h1>Smart Retail Store</h1>
-      <p>Your One-Stop for Quality Products</p>
-    </header>
-    <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="products.html">Products</a>
-      <a href="contact.html">Contacts</a>
-    </nav>
-    <section>
-      <div class="hero">
-      <h2>Welcome to Smart Retail Store</h2>
-      <p>Shop quality products at affordable prices. Fast, reliable and convenient shopping store.</p>
-      <button onclick="window.location.href='products.html'">
-        Start Shopping Today!
-      </button>
+      <div class="container header-content">
+        <div class="logo">Smart<span>Store</span></div>
+        <div>
+          🛒 Cart: <span id="headerCartCount" class="cart-badge">0</span>
+        </div>
       </div>
-      <br><br>
-      <button onclick="window.location.href='../Assignment1/index.html'">
-        Visit Assignment 1 Website
-      </button>
-    </section>
+    </header>
+
+    <nav>
+      <div class="container">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="products.html">Products</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </nav>
+
+    <main>
+      <div class="container">
+        <div class="hero">
+          <h2>Welcome to Smart Retail Store</h2>
+          <p>
+            Shop quality products at affordable prices. Fast, reliable, and
+            convenient shopping.
+          </p>
+          <a href="/RetailStore/products.html" class="btn">Start Shopping</a>
+        </div>
+
+        <div class="features">
+          <div class="feature-box">
+            <div class="icon"></div>
+            <h3>Fast Delivery</h3>
+            <p>Get your items in record time.</p>
+          </div>
+          <div class="feature-box">
+            <div class="icon"></div>
+            <h3>Quality Guarantee</h3>
+            <p>100% authentic products.</p>
+          </div>
+          <div class="feature-box">
+            <div class="icon"></div>
+            <h3>Secure Checkout</h3>
+            <p>Your data is always safe.</p>
+          </div>
+        </div>
+
+        <div class="text-center mt-20">
+          <a href="/index.html" class="btn btn-primary"
+            >Visit Assignment 1 Website</a>
+        </div>
+      </div>
+    </main>
+
     <footer>
-      <hr>
-      <p>David, Aniekpeno Nkereuwem<br>
-      Reg No: AK22/PHS/CSC/018
-      </p>
+      <div class="container">
+        <p>
+          <span>David Aniekpeno Nkereuwem</span> &bull; Reg No:
+          <span>AK22/PHS/CSC/018</span>
+        </p>
+        <p style="margin-top: 8px; font-size: 0.9rem">
+          &copy; 2026 Smart Retail Store
+        </p>
+      </div>
     </footer>
+
     <script src="script.js"></script>
   </body>
 </html>

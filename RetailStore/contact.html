@@ -1,40 +1,83 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact Us</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Smart Retail Store</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
     <header>
-      <h1>Contact Us</h1>
+        <div class="container header-content">
+            <div class="logo">Smart<span>Store</span></div>
+            <div>
+                🛒 Cart: <span id="headerCartCount" class="cart-badge">0</span>
+            </div>
+        </div>
     </header>
-     <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="products.html">Products</a>
-      <a href="contact.html">Contacts</a>
+
+    <nav>
+        <div class="container">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html" class="active">Contact</a>
+        </div>
     </nav>
-    <section>
-    <form>
-      <label>Full Name:</label>
-      <input type="text" placeholder="Enter your name"><br><br>
-      
-      <label>Email</label>
-      <input type="email" placeholder="Enter your email"><br><br>
-      
-      <label>Message</label>
-      <textarea row="6" placeholder="write your message"></textarea><br><br>
-      
-      <button type="submit">Send Message</button>
-    </form>
-    </section>
+
+    <main>
+        <div class="container">
+            <h2 style="font-size:2rem; color:var(--dark);">Get in Touch</h2>
+
+            <div class="card">
+                <form  action="https://api.web3forms.com/submit" method="POST" id="contactForm" onsubmit="return handleContact(event)">
+                  <input
+                  type="hidden"
+                  name="access_key"
+                  value="a1b792d3-d0cf-4e24-a5fa-fda09da6e09f"/>
+                    <div class="form-group">
+                        <label for="fullName">Full Name</label>
+                        <input type="text" id="fullName" placeholder="Enter your name" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" placeholder="Enter your email" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" placeholder="Write your message here" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+                <div id="contactMessage" style="margin-top:20px; font-weight:600; color:var(--primary);"></div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:30px; justify-content:center; margin-top:20px;">
+                <div class="feature-box" style="flex:1; min-width:200px;">
+                    <div class="icon"></div>
+                    <p><strong>Email</strong></p>
+                    <p>smartretail@email.com</p>
+                </div>
+                <div class="feature-box" style="flex:1; min-width:200px;">
+                    <div class="icon"></div>
+                    <p><strong>Phone</strong></p>
+                    <p>+234 800 000 0000</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
     <footer>
-      <hr>
-      <p>Email: Smartretail@gmail.com</p>
-      <p>Phone: +234 800 000 000
+        <div class="container">
+            <p>
+                <span>David Aniekpeno Nkereuwem</span> &bull; 
+                Reg No: <span>AK22/PHS/CSC/018</span>
+            </p>
+            <p style="margin-top:8px; font-size:0.9rem;">&copy; 2026 Smart Retail Store</p>
+        </div>
     </footer>
+
     <script src="script.js"></script>
-  </body>
+</body>
 </html>

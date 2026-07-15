@@ -1,31 +1,70 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Smart Retail Store</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
     <header>
-      <h1>About Smart Retail Store</h1>
+        <div class="container header-content">
+            <div class="logo">Smart<span>Store</span></div>
+            <div>
+                🛒 Cart: <span id="headerCartCount" class="cart-badge">0</span>
+            </div>
+        </div>
     </header>
-      <nav>
-      <a href="index.html">Home</a>
-      <a href="about.html">About</a>
-      <a href="products.html">Products</a>
-      <a href="contact.html">Contacts</a>
+
+    <nav>
+        <div class="container">
+            <a href="index.html">Home</a>
+            <a href="about.html" class="active">About</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact</a>
+        </div>
     </nav>
-    <section>
-      <h2>Who we are</h2>
-      <p>Smart Retail Store is a simple online shopping platform created as a web development project. It demonstrate how HTML, CSS, ansd JavaScript work together to build an interactive website.</p>
-      <h2>Our Mission</h2>
-      <p>Our mission is to provide customers with quality products at affordable prices while delivering an easy and enjoyable shopping experience.</p>
-      </section>
-      <footer>
-      <hr>
-      <p>&copy; 2026 Smart Retail Store</p>
+
+    <main>
+        <div class="container">
+            <h2 style="font-size:2rem; color:var(--dark);">About Smart Retail Store</h2>
+
+            <div class="card">
+                <h3>Who We Are</h3>
+                <p>
+                    Smart Retail Store is a simple online shopping platform created as a web development project. 
+                    It demonstrates how HTML, CSS, and JavaScript work together to build an interactive website 
+                    with a fully functional shopping cart.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Our Mission</h3>
+                <p>
+                    Our mission is to provide customers with quality products at affordable prices while delivering 
+                    an easy and enjoyable shopping experience.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Student Information</h3>
+                <p><strong>Name:</strong> David Aniekpeno Nkereuwem</p>
+                <p><strong>Registration Number:</strong> AK22/PHS/CSC/018</p>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>
+                <span>David Aniekpeno Nkereuwem</span> &bull; 
+                Reg No: <span>AK22/PHS/CSC/018</span>
+            </p>
+            <p style="margin-top:8px; font-size:0.9rem;">&copy; 2026 Smart Retail Store</p>
+        </div>
     </footer>
+
     <script src="script.js"></script>
-  </body>
+</body>
 </html>

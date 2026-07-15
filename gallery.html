@@ -1,37 +1,59 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Gallery</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  
-  <body>
-    <h1>Gallery</h1>
-    <hr>
-      <nav>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="services.html">Services</a></li>
-        <li><a href="gallery.html">Gallery</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-    <hr>
-    <h2>My Gallery</h2>
-    <p>Below are sample images representing my interest.</p>
-    <img src="images/web-design.jpg" alt="Web Design" width="250">
-    <img src="images/programming.jpg" alt="Programming" width="250">
-    <img src="images/design.jpg" alt="Design" width="250">
-    <img src="images/game.jpg" alt="Game Development" width="250">
-    <hr>
-    <p>This images represent my passion for web development, UI/UX design and game developer.</p>
-    <hr>
-    <a href="index.html">
-      <button>Back to Home</button>
-    </a>
-    
-  </body>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <div class="container header-content">
+            <div class="logo">David<span>.</span></div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h1 class="page-title">Gallery</h1>
+
+            <div class="card">
+                <h2 class="sub-title">My Interests</h2>
+                <p>Below are images representing my passions in tech.</p>
+
+                <div class="gallery-grid">
+                     <img src="images/web-design.jpg" alt="Web Design">
+                     <img src="images/programming.jpg" alt="Programming">
+                     <img src="images/design.jpg" alt="Design">
+                     <img src="images/game.jpg" alt="Game Development">
+                </div>
+
+                <p>
+                    These images represent my passion for web development, software engineering, and cybersecurity.
+                </p>
+            </div>
+
+            <div class="text-center mt-20">
+                <a href="index.html" class="btn btn-secondary">Back to Home</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            &copy; 2026 <span>David Aniekpeno Nkereuwem</span> &bull; All rights reserved.
+        </div>
+    </footer>
+
+</body>
 </html>
